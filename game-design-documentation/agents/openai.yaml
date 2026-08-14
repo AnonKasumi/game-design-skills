@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Design Documentation"
+  short_description: "把零碎游戏想法转化为可开发、可追踪、可验收的设计文档"
+  default_prompt: "Use $game-design-documentation to organize my fragmented game ideas and produce the minimum actionable design document set."
